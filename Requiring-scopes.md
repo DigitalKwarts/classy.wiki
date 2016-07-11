@@ -1,4 +1,3 @@
-## Requiring scopes
 Very often WordPress pages have common layouts and are based on the same set of data, however each of them requires some more specific data. Classy provides an easy way on how the data can be structured and then loaded and extended:
 
 First of all you need to require your default page scope like this:
