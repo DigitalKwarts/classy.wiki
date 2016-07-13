@@ -1,6 +1,6 @@
 ## Config
 
-[Custom post types](https://github.com/anrw/classy/wiki/Custom-post-types)
+[Custom Post Types](https://github.com/anrw/classy/wiki/Custom-post-types)
 
 [Post formats](https://github.com/anrw/classy/wiki/Post-formats)
 
