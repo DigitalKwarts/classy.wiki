@@ -17,4 +17,4 @@ First of all you need to go to your theme config in `themename/app/config.php` a
 	'multiple' => __( 'Galleries', 'textdomain' ),
 ),
 ```
-The structure is the same as for `register_post_type` function, described in `https://codex.wordpress.org/Post_Formats` with one exception that we have added `Singular` and `Multiple` keys to generate all required labels automatically.
+The structure is the same as for `register_post_type` function, described in [Post Formats](https://codex.wordpress.org/Post_Formats) with one exception that we have added `Singular` and `Multiple` keys to generate all required labels automatically.
